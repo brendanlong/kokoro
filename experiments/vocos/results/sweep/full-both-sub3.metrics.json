@@ -1,0 +1,104 @@
+{
+ "config": {
+  "init": "ckpt/ml-both-sub3.pt",
+  "lr": 0.0002,
+  "loss": {
+   "msmel": 1,
+   "stft": 1,
+   "phase": 1,
+   "cplx": 1
+  },
+  "model": {
+   "dim": 512,
+   "layers": 8,
+   "mult": 3,
+   "head": "both",
+   "full_band": true,
+   "sub": 3,
+   "noise": false
+  }
+ },
+ "steps": 100000,
+ "metrics": {
+  "mel": 0.47282,
+  "stft": 0.80007,
+  "msmel": 0.21503,
+  "phase": 0.53555,
+  "cplx": 0.22101,
+  "voiced_2_8k_phase": 0.70038,
+  "voiced_2_8k_bin_step": 0.56871,
+  "voiced_2_8k_frame_step": 0.61815,
+  "level_abs_db": 1.08682,
+  "level_bias_voiced_db": -0.2345,
+  "level_bias_unvoiced_db": -0.64561,
+  "unvoiced_logmag_bias": -0.03793,
+  "periodicity_rmse": 0.1102,
+  "vuv_f1": 0.94616,
+  "pitch_rmse_cents": 19.863,
+  "by_lang": {
+   "a": {
+    "msmel": 0.2249,
+    "stft": 0.8255,
+    "phase": 0.5441,
+    "level_abs_db": 1.2402,
+    "periodicity_rmse": 0.1142
+   },
+   "b": {
+    "msmel": 0.2229,
+    "stft": 0.8666,
+    "phase": 0.5502,
+    "level_abs_db": 1.1474,
+    "periodicity_rmse": 0.0964
+   },
+   "e": {
+    "msmel": 0.2331,
+    "stft": 0.8685,
+    "phase": 0.4709,
+    "level_abs_db": 1.1977,
+    "periodicity_rmse": 0.1112
+   },
+   "f": {
+    "msmel": 0.2061,
+    "stft": 0.8603,
+    "phase": 0.5473,
+    "level_abs_db": 0.982,
+    "periodicity_rmse": 0.101
+   },
+   "h": {
+    "msmel": 0.2116,
+    "stft": 0.6607,
+    "phase": 0.5944,
+    "level_abs_db": 1.0244,
+    "periodicity_rmse": 0.1349
+   },
+   "i": {
+    "msmel": 0.2276,
+    "stft": 0.8316,
+    "phase": 0.5594,
+    "level_abs_db": 1.0893,
+    "periodicity_rmse": 0.1023
+   },
+   "j": {
+    "msmel": 0.1857,
+    "stft": 0.7253,
+    "phase": 0.5597,
+    "level_abs_db": 1.0938,
+    "periodicity_rmse": 0.0781
+   },
+   "p": {
+    "msmel": 0.2325,
+    "stft": 0.8333,
+    "phase": 0.4635,
+    "level_abs_db": 1.0818,
+    "periodicity_rmse": 0.1042
+   },
+   "z": {
+    "msmel": 0.1909,
+    "stft": 0.7287,
+    "phase": 0.5303,
+    "level_abs_db": 0.9248,
+    "periodicity_rmse": 0.1494
+   }
+  }
+ }
+}
