@@ -8,7 +8,7 @@ sentence has (the middle matches the whole sentence's to 67 dB, review_cpu.py).
 usage: train.py CORPUS_DIR VAL_CORPUS_DIR OUT_PT STEPS [CONFIG_JSON]
 
 CONFIG_JSON: {"model": VocosDecoder's keyword arguments, "loss": {term: weight}, "seed": 0,
-"init": a checkpoint to start from, "phase_voiced_only": the phase and cplx terms skip unvoiced stretches,
+"init": a checkpoint to start from (its own model config wins), "lr": the peak learning rate (5e-4), "phase_voiced_only": the phase and cplx terms skip unvoiced stretches,
 where a decoder with a noise branch should not be matching the teacher's phase}. The default is the decoder and losses of v2. A run that finds
 OUT_PT's ".resume" file carries on from it.
 """
@@ -30,7 +30,6 @@ CORPUS, VAL, OUT = sys.argv[1:4]
 STEPS = int(sys.argv[4])
 CONFIG = json.loads(sys.argv[5]) if len(sys.argv) > 5 else {}
 BATCH = 16
-LR = 5e-4
 SAVE_EVERY = 2000
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 seed = CONFIG.get("seed", 0)
@@ -44,7 +43,7 @@ params = [p for p in decoder.parameters() if p.requires_grad]
 print("config", json.dumps({**CONFIG, "model": decoder.config, "loss": spectral.weights}),
       "decoder params M", round(sum(p.numel() for p in params) / 1e6, 2), flush=True)
 
-opt = torch.optim.AdamW(params, lr=LR, betas=(0.8, 0.9), weight_decay=0.01)
+opt = torch.optim.AdamW(params, lr=CONFIG.get("lr", 5e-4), betas=(0.8, 0.9), weight_decay=0.01)
 warmup = max(1, STEPS // 50)
 sched = torch.optim.lr_scheduler.LambdaLR(
     opt, lambda i: min(1, (i + 1) / warmup) * 0.5 * (1 + math.cos(math.pi * min(i, STEPS) / STEPS)))

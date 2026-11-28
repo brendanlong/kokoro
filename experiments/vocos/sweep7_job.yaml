@@ -1,0 +1,25 @@
+# The full distilled model: the multilingual decoders (sweep 6, trained on the original Kokoro's
+# features) fine-tuned on a corpus rendered behind the multilingual student front, about twice the
+# size (10 h of English novels and 10 h of Wikipedia per language setting, nominal). Needs
+# ckpt/front-ml-{te-audio,frame_side}.pt, ckpt/ml-both-sub3{,-d384}.pt and
+# ckpt/data/corpus-{train,val}.jsonl, untracked. The validation corpus is the transfer check's.
+name: vocos-sweep7-finetune
+setup: bash experiments/vocos/setup.sh
+command: bash experiments/vocos/sweep.sh experiments/vocos/out/sweep7 100000 'full-both-sub3={"init":"ckpt/ml-both-sub3.pt","lr":2e-4,"loss":{"msmel":1,"stft":1,"phase":1,"cplx":1}}' 'full-both-sub3-d384={"init":"ckpt/ml-both-sub3-d384.pt","lr":2e-4,"loss":{"msmel":1,"stft":1,"phase":1,"cplx":1}}'
+gpus: 1
+priority: 10
+env:
+  REQUIRE_CUDA: "1"
+  PYTHONUNBUFFERED: "1"
+  PYTORCH_CUDA_ALLOC_CONF: expandable_segments:True
+  CORPUS_NAME: kokoro-vocos-front-ml
+  FRONT_STUDENTS: ckpt/front-ml-te-audio.pt
+  FRONT_FRAME_SIDE: ckpt/front-ml-frame_side.pt
+  TRAIN_N: "36537"
+  VAL_N: "180"
+secrets: [AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY]
+outputs:
+  - path: experiments/vocos/out/sweep7
+    s3: s3://brendanlong-experiments/kokoro-vocos/{job_id}/sweep7
+estimated_runtime_min: 360
+max_runtime_min: 720
