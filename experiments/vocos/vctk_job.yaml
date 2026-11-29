@@ -1,0 +1,17 @@
+# Needs ckpt/distilled-front-512.pt (Órë TTS v0.2's decoder), untracked, and the host's
+# kokoro-vocos-front-ml corpus. Downloads VCTK 0.92 (11 GB) once into $GPUC_DATA_DIR/vctk-24k.
+name: vocos-vctk-critics
+setup: bash experiments/vocos/setup.sh
+command: bash experiments/vocos/run_vctk.sh experiments/vocos/out/vctk
+gpus: 1
+priority: 35
+env:
+  REQUIRE_CUDA: "1"
+  PYTHONUNBUFFERED: "1"
+  PYTORCH_CUDA_ALLOC_CONF: expandable_segments:True
+secrets: [AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY]
+outputs:
+  - path: experiments/vocos/out/vctk
+    s3: s3://brendanlong-experiments/kokoro-vocos/{job_id}/vctk
+estimated_runtime_min: 560
+max_runtime_min: 900

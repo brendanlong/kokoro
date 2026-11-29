@@ -76,6 +76,24 @@ class Corpus:
         return [torch.stack(x) for x in zip(*rows)]
 
 
+class RealSpeech:
+    """prep_vctk.py's recordings, for crops of real speech."""
+
+    def __init__(self, path, dev):
+        self.dev = dev
+        self.audio = np.memmap(os.path.join(path, "audio.i16"), dtype=np.int16, mode="r")
+        self.index = json.load(open(os.path.join(path, "index.json")))
+
+    def crops(self, rng: random.Random, n: int, samples: int):
+        """[n, samples] from random recordings, weighted by how many crops each holds."""
+        rows = [e for e in self.index if e["samples"] >= samples]
+        out = []
+        for e in rng.choices(rows, [e["samples"] - samples + 1 for e in rows], k=n):
+            a = e["offset"] + rng.randrange(e["samples"] - samples + 1)
+            out.append(torch.from_numpy(np.array(self.audio[a : a + samples])))
+        return torch.stack(out).to(self.dev).float() / 32767
+
+
 def make_decoder(dev, init=None, **config):
     kokoro = KModel(repo_id="hexgrad/Kokoro-82M").eval()
     return (vm.load(kokoro.decoder, init) if init else vm.from_kokoro(kokoro.decoder, **config)).to(dev)

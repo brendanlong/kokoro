@@ -10,7 +10,11 @@ with only mel and STFT, stage two came out about 1 dB quieter than the teacher o
 
 usage: train_adv.py CORPUS_DIR VAL_CORPUS_DIR INIT_PT OUT_PT STEPS [CONFIG_JSON]
 CONFIG_JSON: {"loss": {term: weight}}, common.Spectral's terms, as stage one had them (default mel
-and STFT).
+and STFT); "real": a directory of real speech (prep_vctk.py) and "real_share": the share of the
+critics' real examples taken from it instead of from the teacher's audio. A real crop is scaled to
+its teacher crop's level, so the critics can't tell the two by loudness. Feature matching and the
+spectral terms stay against the teacher's audio either way: the real speech is other people saying
+other things, so all it can teach is what speech sounds like.
 """
 import json
 import random
@@ -46,6 +50,21 @@ train, val = common.Corpus(CORPUS, dev), common.Corpus(VAL, dev)
 spectral = common.Spectral(dev, CONFIG.get("loss"))
 decoder = common.make_decoder(dev, INIT)
 disc = Discriminators().to(dev)
+people = common.RealSpeech(CONFIG["real"], dev) if CONFIG.get("real") else None
+REAL_SHARE = CONFIG.get("real_share", 1.0)
+
+
+def critics_real(teacher_audio):
+    """The critics' real examples: the teacher's crops, some or all replaced by real speech."""
+    if people is None:
+        return teacher_audio
+    speech = people.crops(rng, len(teacher_audio), teacher_audio.shape[1])
+    rms = lambda a: a.pow(2).mean(1, keepdim=True).sqrt()  # noqa: E731
+    speech = speech * (rms(teacher_audio) / rms(speech).clamp(min=1e-4)).clamp(0.25, 4.0)
+    use = torch.tensor([rng.random() < REAL_SHARE for _ in teacher_audio], device=dev)[:, None]
+    return torch.where(use, speech, teacher_audio)
+
+
 g_params = [p for p in decoder.parameters() if p.requires_grad]
 opt_g = torch.optim.AdamW(g_params, lr=LR, betas=(0.8, 0.99), weight_decay=0.01)
 opt_d = torch.optim.AdamW(disc.parameters(), lr=LR, betas=(0.8, 0.99), weight_decay=0.01)
@@ -64,7 +83,7 @@ for step in range(1, STEPS + 1):
     with torch.autocast("cuda", dtype=torch.bfloat16):
         fake = decoder(asr, f0, n, style, source=source, cycles0=cycles0)[:, 0, common.SCORED].float()
 
-        d_loss = discriminator_loss(disc(real), disc(fake.detach()))
+        d_loss = discriminator_loss(disc(critics_real(real)), disc(fake.detach()))
     d_loss.backward()
     torch.nn.utils.clip_grad_norm_(disc.parameters(), 10.0)
     opt_d.step()
