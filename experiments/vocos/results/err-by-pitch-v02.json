@@ -1,0 +1,207 @@
+{
+ "elsewhere (voiced)": {
+  "frames": 20987,
+  "logmag_err_0-2k": 0.491,
+  "phase_err_0-2k": 0.577,
+  "logmag_err_2-8k": 0.586,
+  "phase_err_2-8k": 0.728
+ },
+ "elsewhere (voiced) | American": {
+  "frames": 10917,
+  "logmag_err_0-2k": 0.499,
+  "phase_err_0-2k": 0.574,
+  "logmag_err_2-8k": 0.594,
+  "phase_err_2-8k": 0.727
+ },
+ "elsewhere (voiced) | British": {
+  "frames": 10070,
+  "logmag_err_0-2k": 0.483,
+  "phase_err_0-2k": 0.58,
+  "logmag_err_2-8k": 0.577,
+  "phase_err_2-8k": 0.73
+ },
+ "phrase end (voiced)": {
+  "frames": 5657,
+  "logmag_err_0-2k": 0.503,
+  "phase_err_0-2k": 0.627,
+  "logmag_err_2-8k": 0.58,
+  "phase_err_2-8k": 0.699
+ },
+ "phrase end (voiced) | American": {
+  "frames": 2850,
+  "logmag_err_0-2k": 0.515,
+  "phase_err_0-2k": 0.644,
+  "logmag_err_2-8k": 0.584,
+  "phase_err_2-8k": 0.691
+ },
+ "phrase end (voiced) | British": {
+  "frames": 2807,
+  "logmag_err_0-2k": 0.491,
+  "phase_err_0-2k": 0.61,
+  "logmag_err_2-8k": 0.575,
+  "phase_err_2-8k": 0.707
+ },
+ "pitch 0-90 Hz": {
+  "frames": 3636,
+  "logmag_err_0-2k": 0.521,
+  "phase_err_0-2k": 0.606,
+  "logmag_err_2-8k": 0.562,
+  "phase_err_2-8k": 0.572
+ },
+ "pitch 0-90 Hz | American": {
+  "frames": 2249,
+  "logmag_err_0-2k": 0.522,
+  "phase_err_0-2k": 0.602,
+  "logmag_err_2-8k": 0.572,
+  "phase_err_2-8k": 0.583
+ },
+ "pitch 0-90 Hz | British": {
+  "frames": 1387,
+  "logmag_err_0-2k": 0.52,
+  "phase_err_0-2k": 0.611,
+  "logmag_err_2-8k": 0.547,
+  "phase_err_2-8k": 0.555
+ },
+ "pitch 120-160 Hz": {
+  "frames": 6405,
+  "logmag_err_0-2k": 0.483,
+  "phase_err_0-2k": 0.555,
+  "logmag_err_2-8k": 0.578,
+  "phase_err_2-8k": 0.721
+ },
+ "pitch 120-160 Hz | American": {
+  "frames": 3363,
+  "logmag_err_0-2k": 0.495,
+  "phase_err_0-2k": 0.572,
+  "logmag_err_2-8k": 0.586,
+  "phase_err_2-8k": 0.727
+ },
+ "pitch 120-160 Hz | British": {
+  "frames": 3042,
+  "logmag_err_0-2k": 0.469,
+  "phase_err_0-2k": 0.537,
+  "logmag_err_2-8k": 0.569,
+  "phase_err_2-8k": 0.714
+ },
+ "pitch 160-220 Hz": {
+  "frames": 8758,
+  "logmag_err_0-2k": 0.486,
+  "phase_err_0-2k": 0.585,
+  "logmag_err_2-8k": 0.588,
+  "phase_err_2-8k": 0.758
+ },
+ "pitch 160-220 Hz | American": {
+  "frames": 4177,
+  "logmag_err_0-2k": 0.501,
+  "phase_err_0-2k": 0.594,
+  "logmag_err_2-8k": 0.597,
+  "phase_err_2-8k": 0.757
+ },
+ "pitch 160-220 Hz | British": {
+  "frames": 4581,
+  "logmag_err_0-2k": 0.472,
+  "phase_err_0-2k": 0.578,
+  "logmag_err_2-8k": 0.579,
+  "phase_err_2-8k": 0.759
+ },
+ "pitch 220-300 Hz": {
+  "frames": 2963,
+  "logmag_err_0-2k": 0.512,
+  "phase_err_0-2k": 0.647,
+  "logmag_err_2-8k": 0.611,
+  "phase_err_2-8k": 0.829
+ },
+ "pitch 220-300 Hz | American": {
+  "frames": 1277,
+  "logmag_err_0-2k": 0.529,
+  "phase_err_0-2k": 0.641,
+  "logmag_err_2-8k": 0.624,
+  "phase_err_2-8k": 0.825
+ },
+ "pitch 220-300 Hz | British": {
+  "frames": 1686,
+  "logmag_err_0-2k": 0.499,
+  "phase_err_0-2k": 0.652,
+  "logmag_err_2-8k": 0.602,
+  "phase_err_2-8k": 0.833
+ },
+ "pitch 300-1000 Hz": {
+  "frames": 110,
+  "logmag_err_0-2k": 0.573,
+  "phase_err_0-2k": 0.754,
+  "logmag_err_2-8k": 0.647,
+  "phase_err_2-8k": 0.916
+ },
+ "pitch 300-1000 Hz | American": {
+  "frames": 12,
+  "logmag_err_0-2k": 0.575,
+  "phase_err_0-2k": 0.69,
+  "logmag_err_2-8k": 0.772,
+  "phase_err_2-8k": 1.057
+ },
+ "pitch 300-1000 Hz | British": {
+  "frames": 98,
+  "logmag_err_0-2k": 0.572,
+  "phase_err_0-2k": 0.761,
+  "logmag_err_2-8k": 0.631,
+  "phase_err_2-8k": 0.899
+ },
+ "pitch 90-120 Hz": {
+  "frames": 4772,
+  "logmag_err_0-2k": 0.49,
+  "phase_err_0-2k": 0.58,
+  "logmag_err_2-8k": 0.587,
+  "phase_err_2-8k": 0.701
+ },
+ "pitch 90-120 Hz | American": {
+  "frames": 2689,
+  "logmag_err_0-2k": 0.484,
+  "phase_err_0-2k": 0.562,
+  "logmag_err_2-8k": 0.592,
+  "phase_err_2-8k": 0.716
+ },
+ "pitch 90-120 Hz | British": {
+  "frames": 2083,
+  "logmag_err_0-2k": 0.497,
+  "phase_err_0-2k": 0.602,
+  "logmag_err_2-8k": 0.58,
+  "phase_err_2-8k": 0.682
+ },
+ "pitch at phrase end | American": {
+  "frames": 2850,
+  "f0_hz": 114.892
+ },
+ "pitch at phrase end | British": {
+  "frames": 2807,
+  "f0_hz": 126.321
+ },
+ "pitch elsewhere | American": {
+  "frames": 10917,
+  "f0_hz": 151.774
+ },
+ "pitch elsewhere | British": {
+  "frames": 10070,
+  "f0_hz": 166.91
+ },
+ "unvoiced": {
+  "frames": 8686,
+  "logmag_err_0-2k": 0.689,
+  "phase_err_0-2k": 0.292,
+  "logmag_err_2-8k": 0.652,
+  "phase_err_2-8k": 0.219
+ },
+ "unvoiced | American": {
+  "frames": 4635,
+  "logmag_err_0-2k": 0.628,
+  "phase_err_0-2k": 0.302,
+  "logmag_err_2-8k": 0.593,
+  "phase_err_2-8k": 0.227
+ },
+ "unvoiced | British": {
+  "frames": 4051,
+  "logmag_err_0-2k": 0.759,
+  "phase_err_0-2k": 0.28,
+  "logmag_err_2-8k": 0.719,
+  "phase_err_2-8k": 0.209
+ }
+}
