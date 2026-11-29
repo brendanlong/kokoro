@@ -105,7 +105,10 @@ class RealSpeech:
 
 def make_decoder(dev, init=None, **config):
     kokoro = KModel(repo_id="hexgrad/Kokoro-82M").eval()
-    return (vm.load(kokoro.decoder, init) if init else vm.from_kokoro(kokoro.decoder, **config)).to(dev)
+    if init:  # the checkpoint's own config, plus a noise branch if asked for
+        assert set(config) <= {"noise"}, config
+        return vm.load(kokoro.decoder, init, **config).to(dev)
+    return vm.from_kokoro(kokoro.decoder, **config).to(dev)
 
 
 def save(module, path, **extra):

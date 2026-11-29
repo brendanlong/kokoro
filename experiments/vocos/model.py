@@ -223,9 +223,20 @@ def from_kokoro(decoder: nn.Module, **kw) -> VocosDecoder:
     return VocosDecoder(decoder.generator.m_source, **kw)
 
 
-def load(decoder: nn.Module, path: str) -> VocosDecoder:
-    """The VocosDecoder a checkpoint holds, built as its saved config says."""
+def load(decoder: nn.Module, path: str, noise: bool = False) -> VocosDecoder:
+    """The VocosDecoder a checkpoint holds, built as its saved config says. `noise` adds a noise
+    branch to one saved without: the head gains its outputs, starting at a gain of e^-4."""
     ckpt = torch.load(path, weights_only=True, map_location="cpu")
-    vocos = from_kokoro(decoder, **ckpt.get("config", {}))
-    vocos.load_state_dict(ckpt["state"])
+    config, state = dict(ckpt.get("config", {})), ckpt["state"]
+    if noise and not config.get("noise"):
+        config["noise"] = True
+        vocos = from_kokoro(decoder, **config)
+        weight, bias = vocos.head.weight.data.zero_(), vocos.head.bias.data.zero_()
+        old = state["head.weight"].shape[0]
+        weight[:old], bias[:old] = state["head.weight"], state["head.bias"]
+        bias[old : old + (len(bias) - old) // 2] = -4.0
+        state = {**state, "head.weight": weight, "head.bias": bias}
+    else:
+        vocos = from_kokoro(decoder, **config)
+    vocos.load_state_dict(state)
     return vocos

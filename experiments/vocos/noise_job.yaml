@@ -1,0 +1,17 @@
+# Needs ckpt/distilled-front-512.pt, ckpt/front-ml-{te-audio,frame_side}.pt and
+# ckpt/data/english-val.jsonl (60 held-out English Wikipedia chunks), untracked.
+name: vocos-noise-finetune
+setup: bash experiments/vocos/setup.sh
+command: bash experiments/vocos/run_noise.sh experiments/vocos/out/noise
+gpus: 1
+priority: 32
+env:
+  REQUIRE_CUDA: "1"
+  PYTHONUNBUFFERED: "1"
+  PYTORCH_CUDA_ALLOC_CONF: expandable_segments:True
+secrets: [AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY]
+outputs:
+  - path: experiments/vocos/out/noise
+    s3: s3://brendanlong-experiments/kokoro-vocos/{job_id}/noise
+estimated_runtime_min: 120
+max_runtime_min: 240
