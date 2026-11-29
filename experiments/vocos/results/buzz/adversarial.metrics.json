@@ -1,0 +1,103 @@
+{
+ "config": {
+  "loss": {
+   "msmel": 1,
+   "stft": 1,
+   "phase": 1,
+   "cplx": 1
+  },
+  "init": "/home/gpuc/.gpuc/jobs/20261129-013610-e2d9e9/workdir/ckpt/distilled-front-512.pt",
+  "model": {
+   "dim": 512,
+   "layers": 8,
+   "mult": 3,
+   "head": "both",
+   "full_band": true,
+   "sub": 3,
+   "noise": false
+  }
+ },
+ "steps": 16000,
+ "metrics": {
+  "mel": 0.4866,
+  "stft": 0.83947,
+  "msmel": 0.23051,
+  "phase": 0.56246,
+  "cplx": 0.23341,
+  "voiced_2_8k_phase": 0.72962,
+  "voiced_2_8k_bin_step": 0.59192,
+  "voiced_2_8k_frame_step": 0.64106,
+  "level_abs_db": 1.15363,
+  "level_bias_voiced_db": 0.12837,
+  "level_bias_unvoiced_db": 0.14052,
+  "unvoiced_logmag_bias": 0.01059,
+  "periodicity_rmse": 0.14324,
+  "vuv_f1": 0.9261,
+  "pitch_rmse_cents": 19.915,
+  "by_lang": {
+   "a": {
+    "msmel": 0.2424,
+    "stft": 0.8762,
+    "phase": 0.5678,
+    "level_abs_db": 1.337,
+    "periodicity_rmse": 0.1353
+   },
+   "b": {
+    "msmel": 0.2376,
+    "stft": 0.9059,
+    "phase": 0.5759,
+    "level_abs_db": 1.1812,
+    "periodicity_rmse": 0.1251
+   },
+   "e": {
+    "msmel": 0.2503,
+    "stft": 0.8881,
+    "phase": 0.4991,
+    "level_abs_db": 1.2437,
+    "periodicity_rmse": 0.1117
+   },
+   "f": {
+    "msmel": 0.2192,
+    "stft": 0.8954,
+    "phase": 0.5708,
+    "level_abs_db": 1.0324,
+    "periodicity_rmse": 0.1035
+   },
+   "h": {
+    "msmel": 0.2251,
+    "stft": 0.7019,
+    "phase": 0.6162,
+    "level_abs_db": 1.0852,
+    "periodicity_rmse": 0.2194
+   },
+   "i": {
+    "msmel": 0.2434,
+    "stft": 0.8772,
+    "phase": 0.586,
+    "level_abs_db": 1.1048,
+    "periodicity_rmse": 0.1117
+   },
+   "j": {
+    "msmel": 0.2008,
+    "stft": 0.7728,
+    "phase": 0.5845,
+    "level_abs_db": 1.234,
+    "periodicity_rmse": 0.0869
+   },
+   "p": {
+    "msmel": 0.2467,
+    "stft": 0.8541,
+    "phase": 0.4901,
+    "level_abs_db": 1.127,
+    "periodicity_rmse": 0.1106
+   },
+   "z": {
+    "msmel": 0.209,
+    "stft": 0.7836,
+    "phase": 0.5717,
+    "level_abs_db": 1.0373,
+    "periodicity_rmse": 0.285
+   }
+  }
+ }
+}
