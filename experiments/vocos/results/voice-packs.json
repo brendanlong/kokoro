@@ -1,0 +1,55 @@
+{
+ "voices": 54,
+ "timbre (decoder)": {
+  "voice share": 0.9686,
+  "length share": 0.016,
+  "voice x length share": 0.0154,
+  "interaction left after 1 factors": 0.0105,
+  "interaction left after 2 factors": 0.0088,
+  "interaction left after 4 factors": 0.0064,
+  "interaction left after 8 factors": 0.004,
+  "cosine to row 200 at length": {
+   "1": 0.65,
+   "5": 0.786,
+   "10": 0.849,
+   "22": 0.917,
+   "50": 0.972,
+   "100": 0.995,
+   "300": 1.0,
+   "510": 0.993
+  },
+  "mean cosine between voices at length": {
+   "1": 0.481,
+   "10": 0.437,
+   "50": 0.389,
+   "200": 0.368,
+   "510": 0.374
+  }
+ },
+ "prosody (predictors)": {
+  "voice share": 0.755,
+  "length share": 0.1144,
+  "voice x length share": 0.1307,
+  "interaction left after 1 factors": 0.0956,
+  "interaction left after 2 factors": 0.0716,
+  "interaction left after 4 factors": 0.0475,
+  "interaction left after 8 factors": 0.0294,
+  "cosine to row 200 at length": {
+   "1": 0.274,
+   "5": 0.398,
+   "10": 0.481,
+   "22": 0.616,
+   "50": 0.808,
+   "100": 0.96,
+   "300": 0.998,
+   "510": 0.937
+  },
+  "mean cosine between voices at length": {
+   "1": 0.515,
+   "10": 0.53,
+   "50": 0.509,
+   "200": 0.447,
+   "510": 0.468
+  }
+ }
+}
