@@ -1,0 +1,104 @@
+{
+ "summary": {
+  "sentences": 7,
+  "seeds": 4,
+  "between_takes_phrase_end": 0.171,
+  "between_takes_elsewhere": 0.157,
+  "periodicity_elsewhere": 0.5,
+  "periodicity_phrase_end_mean": 0.246,
+  "periodicity_phrase_end_best_minus_worst_take": 0.03
+ },
+ "rows": [
+  {
+   "voice": "am_michael",
+   "phrase_end_frames": 53,
+   "between_takes_phrase_end": 0.12636902928352356,
+   "between_takes_elsewhere": 0.15848831832408905,
+   "periodicity_phrase_end_by_take": [
+    0.112,
+    0.117,
+    0.117,
+    0.122
+   ],
+   "periodicity_elsewhere": 0.4742153584957123
+  },
+  {
+   "voice": "am_liam",
+   "phrase_end_frames": 11,
+   "between_takes_phrase_end": 0.24066005647182465,
+   "between_takes_elsewhere": 0.15796352922916412,
+   "periodicity_phrase_end_by_take": [
+    0.003,
+    0.002,
+    0.002,
+    0.003
+   ],
+   "periodicity_elsewhere": 0.46276602149009705
+  },
+  {
+   "voice": "am_echo",
+   "phrase_end_frames": 23,
+   "between_takes_phrase_end": 0.19808368384838104,
+   "between_takes_elsewhere": 0.1741439402103424,
+   "periodicity_phrase_end_by_take": [
+    0.756,
+    0.747,
+    0.748,
+    0.75
+   ],
+   "periodicity_elsewhere": 0.5413447022438049
+  },
+  {
+   "voice": "af_sarah",
+   "phrase_end_frames": 40,
+   "between_takes_phrase_end": 0.12149010598659515,
+   "between_takes_elsewhere": 0.1422794610261917,
+   "periodicity_phrase_end_by_take": [
+    0.206,
+    0.208,
+    0.206,
+    0.204
+   ],
+   "periodicity_elsewhere": 0.577383279800415
+  },
+  {
+   "voice": "am_liam",
+   "phrase_end_frames": 15,
+   "between_takes_phrase_end": 0.16887103021144867,
+   "between_takes_elsewhere": 0.15996474027633667,
+   "periodicity_phrase_end_by_take": [
+    0.006,
+    0.014,
+    0.007,
+    0.011
+   ],
+   "periodicity_elsewhere": 0.5161929130554199
+  },
+  {
+   "voice": "am_adam",
+   "phrase_end_frames": 18,
+   "between_takes_phrase_end": 0.1964913010597229,
+   "between_takes_elsewhere": 0.15683366358280182,
+   "periodicity_phrase_end_by_take": [
+    0.232,
+    0.394,
+    0.216,
+    0.225
+   ],
+   "periodicity_elsewhere": 0.5273646116256714
+  },
+  {
+   "voice": "af_nicole",
+   "phrase_end_frames": 92,
+   "between_takes_phrase_end": 0.14261160790920258,
+   "between_takes_elsewhere": 0.15044459700584412,
+   "periodicity_phrase_end_by_take": [
+    0.373,
+    0.372,
+    0.37,
+    0.37
+   ],
+   "periodicity_elsewhere": 0.39854303002357483
+  }
+ ]
+}
