@@ -1,6 +1,8 @@
 """Listening samples: the original model against the distilled students, fp32, batch 1.
 
-usage: listen.py OUT_DIR NAME=STUDENTS_PT[:PREFIX,...][+FRAME_SIDE_PT][@DECODER_PT] ...
+usage: listen.py OUT_DIR NAME=STUDENTS_PT[:PREFIX,...][+FRAME_SIDE_PT][@DECODER_PT|@kokoro] ...
+(+FRAME_SIDE_PT alone uses that file's own per-frame-norm decoder, which only batch-first v1's file
+trained; with a later frame side give @kokoro or a decoder.)
 Each text in listen_texts.json is rendered by the original, the original with another noise seed
 (how much two renders of the original differ on their own), and each NAME: the students in
 STUDENTS_PT whose LSTM path starts with a PREFIX (all of them without), all with the same seed."""
@@ -40,7 +42,9 @@ def with_students(spec):
 
         m = adaln.make_student(m)
         adaln.load_frame_side(m, torch.load(frame_side, weights_only=True)["state"])
-    if decoder:  # a Vocos-style decoder (experiments/vocos)
+    if decoder == "kokoro":  # Kokoro's own decoder, in place of the frame side's per-frame-norm one
+        m.decoder = copy.deepcopy(teacher.decoder)
+    elif decoder:  # a Vocos-style decoder (experiments/vocos)
         sys.path.insert(0, os.path.join(HERE, "..", "vocos"))
         import model as vm
 
@@ -67,6 +71,7 @@ for i, item in enumerate(json.load(open(os.path.join(HERE, "listen_texts.json"))
         torch.manual_seed(seed)
         with torch.inference_mode():
             audio = seqfwd.forward(m, ids, ref)["audio"].float().cpu().numpy()
+        assert abs(audio).max() > 0.02, f"{name} is silent on text {i}"
         files[name] = f"{i:02d}-{name}.wav"
         sf.write(os.path.join(OUT, files[name]), audio, 24000)
     items.append({**item, "phonemes": ps, "files": files})
