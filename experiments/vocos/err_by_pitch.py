@@ -55,7 +55,7 @@ with torch.no_grad():
             w = T[b].abs() ** 0.3
             values[f"logmag_err_{band}"] = (X[b].abs().clamp(min=1e-5).log() - T[b].abs().clamp(min=1e-5).log()).abs().mean(0)
             values[f"phase_err_{band}"] = ((unit(X[b]) - unit(T[b])).abs() * w).sum(0) / w.sum(0).clamp(min=1e-9)
-        voice = "American" if val.index[i]["voice"][0] == "a" else "British"
+        voice = "lang " + val.index[i].get("lang", val.index[i]["voice"][0])
         for lo, hi in PITCH:
             add(f"pitch {lo}-{hi} Hz", voice, values, voiced & (f0 >= lo) & (f0 < hi))
         add("unvoiced", voice, values, ~voiced)

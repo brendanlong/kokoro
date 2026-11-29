@@ -1,0 +1,17 @@
+# Needs ckpt/distilled-front-512.pt (Órë TTS v0.2's decoder), untracked, and the host's
+# kokoro-vocos-front-ml corpus.
+name: vocos-buzz
+setup: bash experiments/vocos/setup.sh
+command: bash experiments/vocos/run_buzz.sh experiments/vocos/out/buzz
+gpus: 1
+priority: 20
+env:
+  REQUIRE_CUDA: "1"
+  PYTHONUNBUFFERED: "1"
+  PYTORCH_CUDA_ALLOC_CONF: expandable_segments:True
+secrets: [AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY]
+outputs:
+  - path: experiments/vocos/out/buzz
+    s3: s3://brendanlong-experiments/kokoro-vocos/{job_id}/buzz
+estimated_runtime_min: 360
+max_runtime_min: 720

@@ -8,7 +8,8 @@ sentence has (the middle matches the whole sentence's to 67 dB, review_cpu.py).
 usage: train.py CORPUS_DIR VAL_CORPUS_DIR OUT_PT STEPS [CONFIG_JSON]
 
 CONFIG_JSON: {"model": VocosDecoder's keyword arguments, "loss": {term: weight}, "seed": 0,
-"init": a checkpoint to start from (its own model config wins), "lr": the peak learning rate (5e-4), "phase_voiced_only": the phase and cplx terms skip unvoiced stretches,
+"init": a checkpoint to start from (its own model config wins), "lr": the peak learning rate (5e-4), "phrase_end_share": the share of crops placed on a phrase end (common.Corpus.crops),
+"phase_voiced_only": the phase and cplx terms skip unvoiced stretches,
 where a decoder with a noise branch should not be matching the teacher's phase}. The default is the decoder and losses of v2. A run that finds
 OUT_PT's ".resume" file carries on from it.
 """
@@ -68,7 +69,7 @@ if first == 1:
     record({"step": 0, "val": common.validate(decoder, val, spectral)})
 t0, running = time.time(), {}
 for step in range(first, STEPS + 1):
-    asr, f0, n, audio, source, style, cycles0 = train.crops(random.Random(f"{seed}/{step}"), BATCH)
+    asr, f0, n, audio, source, style, cycles0 = train.crops(random.Random(f"{seed}/{step}"), BATCH, CONFIG.get("phrase_end_share", 0.0))
     with torch.autocast(dev, dtype=torch.bfloat16):
         out = decoder(asr, f0, n, style, source=source, cycles0=cycles0)[:, 0]
     voiced = (f0 > 10).repeat_interleave(300, dim=1)[:, common.SCORED] if CONFIG.get("phase_voiced_only") else None

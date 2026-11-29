@@ -48,10 +48,31 @@ class Corpus:
         return (asr, cut(self.f0, 2), cut(self.n, 2), cut(self.audio, 600).float(), cut(self.source, 600).float(),
                 self.style[i].to(self.dev), torch.tensor(cycles0, dtype=torch.float64, device=self.dev))
 
-    def crops(self, rng: random.Random, n: int):
-        """n random crops of SPAN frames, sentences weighted by how many crops they hold, stacked."""
-        rows = [self.sentence(i, rng.randrange(self.index[i]["frames"] - SPAN + 1), SPAN)
-                for i in rng.choices(self.long_enough, self.weights, k=n)]
+    def phrase_ends(self):
+        """(sentence, frame at 80 per second within it) of every voiced frame that 150 ms or more without
+        voice follows, in sentences long enough for a crop: where pitch has fallen to the bottom of
+        the voice and the teacher itself is least steady."""
+        if not hasattr(self, "_phrase_ends"):
+            unvoiced = np.concatenate([[0], np.cumsum(self.f0 <= 10)])
+            pause = 12
+            g = np.nonzero((self.f0[:-pause] > 10) & (unvoiced[pause + 1 :] - unvoiced[1:-pause] == pause))[0]
+            starts = np.array([2 * e["frame_offset"] for e in self.index])
+            sentence = np.searchsorted(starts, g, side="right") - 1
+            ok = np.isin(sentence, self.long_enough)
+            self._phrase_ends = np.stack([sentence[ok], (g - starts[sentence])[ok]], axis=1)
+        return self._phrase_ends
+
+    def crops(self, rng: random.Random, n: int, phrase_end_share: float = 0.0):
+        """n random crops of SPAN frames, stacked: sentences weighted by how many crops they hold, or,
+        for phrase_end_share of them, placed so a phrase end falls in the scored part's later two thirds."""
+        rows = []
+        for i in rng.choices(self.long_enough, self.weights, k=n):
+            start = rng.randrange(self.index[i]["frames"] - SPAN + 1)
+            if rng.random() < phrase_end_share:
+                i, frame = self.phrase_ends()[rng.randrange(len(self.phrase_ends()))].tolist()
+                at = MARGIN + rng.randrange(CROP // 3, CROP)  # where in the crop, at 80 per second
+                start = min(max((frame - at) // 2, 0), self.index[i]["frames"] - SPAN)
+            rows.append(self.sentence(i, start, SPAN))
         return [torch.stack(x) for x in zip(*rows)]
 
 

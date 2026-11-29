@@ -59,7 +59,7 @@ log.write(json.dumps(rec) + "\n")
 t0, running = time.time(), {}
 for step in range(1, STEPS + 1):
     weight = 10.0 if step <= STEPS // 2 else 3.0
-    asr, f0, n, audio, source, style, cycles0 = train.crops(rng, BATCH)
+    asr, f0, n, audio, source, style, cycles0 = train.crops(rng, BATCH, CONFIG.get("phrase_end_share", 0.0))
     real = audio[:, common.SCORED]
     with torch.autocast("cuda", dtype=torch.bfloat16):
         fake = decoder(asr, f0, n, style, source=source, cycles0=cycles0)[:, 0, common.SCORED].float()
