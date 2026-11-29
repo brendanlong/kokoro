@@ -62,11 +62,20 @@ class Corpus:
             self._phrase_ends = np.stack([sentence[ok], (g - starts[sentence])[ok]], axis=1)
         return self._phrase_ends
 
-    def crops(self, rng: random.Random, n: int, phrase_end_share: float = 0.0):
-        """n random crops of SPAN frames, stacked: sentences weighted by how many crops they hold, or,
-        for phrase_end_share of them, placed so a phrase end falls in the scored part's later two thirds."""
+    def crops(self, rng: random.Random, n: int, phrase_end_share: float = 0.0, lang_weights=None):
+        """n random crops of SPAN frames, stacked: sentences weighted by how many crops they hold (times
+        lang_weights[its language], default 1), or, for phrase_end_share of them, placed so a phrase end
+        falls in the scored part's later two thirds."""
+        weights = self.weights
+        if lang_weights:
+            key = json.dumps(lang_weights, sort_keys=True)
+            if getattr(self, "_lang_key", None) != key:
+                self._lang_key = key
+                self._lang_weights = [w * lang_weights.get(self.index[i].get("lang", "a"), 1.0)
+                                      for i, w in zip(self.long_enough, self.weights)]
+            weights = self._lang_weights
         rows = []
-        for i in rng.choices(self.long_enough, self.weights, k=n):
+        for i in rng.choices(self.long_enough, weights, k=n):
             start = rng.randrange(self.index[i]["frames"] - SPAN + 1)
             if rng.random() < phrase_end_share:
                 i, frame = self.phrase_ends()[rng.randrange(len(self.phrase_ends()))].tolist()
