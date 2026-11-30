@@ -1,0 +1,662 @@
+{
+ "summary": {
+  "sentences": 43,
+  "seeds": 2,
+  "between_takes_phrase_end": 0.157,
+  "between_takes_elsewhere": 0.155,
+  "periodicity_elsewhere": 0.523,
+  "periodicity_phrase_end_mean": 0.33,
+  "periodicity_phrase_end_best_minus_worst_take": 0.017,
+  "student_periodicity_phrase_end": 0.355,
+  "teacher_periodicity_phrase_end": 0.328,
+  "student_periodicity_elsewhere": 0.531,
+  "teacher_periodicity_elsewhere": 0.524
+ },
+ "rows": [
+  {
+   "voice": "am_michael",
+   "phrase_end_frames": 53,
+   "student_periodicity_phrase_end": 0.28748276829719543,
+   "teacher_periodicity_phrase_end": 0.11499427258968353,
+   "student_periodicity_elsewhere": 0.5299544334411621,
+   "teacher_periodicity_elsewhere": 0.47396233677864075,
+   "between_takes_phrase_end": 0.13021288812160492,
+   "between_takes_elsewhere": 0.16637909412384033,
+   "periodicity_phrase_end_by_take": [
+    0.115,
+    0.116
+   ],
+   "periodicity_elsewhere": 0.4743715524673462
+  },
+  {
+   "voice": "am_liam",
+   "phrase_end_frames": 11,
+   "student_periodicity_phrase_end": 0.002571923192590475,
+   "teacher_periodicity_phrase_end": 0.0015854142839089036,
+   "student_periodicity_elsewhere": 0.48741522431373596,
+   "teacher_periodicity_elsewhere": 0.46502184867858887,
+   "between_takes_phrase_end": 0.20504821836948395,
+   "between_takes_elsewhere": 0.15871600806713104,
+   "periodicity_phrase_end_by_take": [
+    0.002,
+    0.002
+   ],
+   "periodicity_elsewhere": 0.46378442645072937
+  },
+  {
+   "voice": "am_echo",
+   "phrase_end_frames": 23,
+   "student_periodicity_phrase_end": 0.7811509966850281,
+   "teacher_periodicity_phrase_end": 0.7519258260726929,
+   "student_periodicity_elsewhere": 0.5476689338684082,
+   "teacher_periodicity_elsewhere": 0.5416737198829651,
+   "between_takes_phrase_end": 0.17445220053195953,
+   "between_takes_elsewhere": 0.1739620566368103,
+   "periodicity_phrase_end_by_take": [
+    0.752,
+    0.752
+   ],
+   "periodicity_elsewhere": 0.5409892201423645
+  },
+  {
+   "voice": "af_sarah",
+   "phrase_end_frames": 40,
+   "student_periodicity_phrase_end": 0.19038711488246918,
+   "teacher_periodicity_phrase_end": 0.20163007080554962,
+   "student_periodicity_elsewhere": 0.5817798972129822,
+   "teacher_periodicity_elsewhere": 0.5774421691894531,
+   "between_takes_phrase_end": 0.11906874179840088,
+   "between_takes_elsewhere": 0.14238591492176056,
+   "periodicity_phrase_end_by_take": [
+    0.202,
+    0.206
+   ],
+   "periodicity_elsewhere": 0.5756075382232666
+  },
+  {
+   "voice": "am_liam",
+   "phrase_end_frames": 15,
+   "student_periodicity_phrase_end": 0.006529065314680338,
+   "teacher_periodicity_phrase_end": 0.0047214883379638195,
+   "student_periodicity_elsewhere": 0.5220140218734741,
+   "teacher_periodicity_elsewhere": 0.5145798325538635,
+   "between_takes_phrase_end": 0.18731436133384705,
+   "between_takes_elsewhere": 0.1556473970413208,
+   "periodicity_phrase_end_by_take": [
+    0.005,
+    0.006
+   ],
+   "periodicity_elsewhere": 0.5152122378349304
+  },
+  {
+   "voice": "am_adam",
+   "phrase_end_frames": 18,
+   "student_periodicity_phrase_end": 0.3987199068069458,
+   "teacher_periodicity_phrase_end": 0.41601359844207764,
+   "student_periodicity_elsewhere": 0.5289472341537476,
+   "teacher_periodicity_elsewhere": 0.5254365801811218,
+   "between_takes_phrase_end": 0.20405012369155884,
+   "between_takes_elsewhere": 0.1600862592458725,
+   "periodicity_phrase_end_by_take": [
+    0.416,
+    0.237
+   ],
+   "periodicity_elsewhere": 0.5247242450714111
+  },
+  {
+   "voice": "af_nicole",
+   "phrase_end_frames": 92,
+   "student_periodicity_phrase_end": 0.42404207587242126,
+   "teacher_periodicity_phrase_end": 0.3703549802303314,
+   "student_periodicity_elsewhere": 0.4604385495185852,
+   "teacher_periodicity_elsewhere": 0.40214774012565613,
+   "between_takes_phrase_end": 0.1452980488538742,
+   "between_takes_elsewhere": 0.1467055380344391,
+   "periodicity_phrase_end_by_take": [
+    0.37,
+    0.361
+   ],
+   "periodicity_elsewhere": 0.40192121267318726
+  },
+  {
+   "voice": "af_sarah",
+   "phrase_end_frames": 54,
+   "student_periodicity_phrase_end": 0.4885076880455017,
+   "teacher_periodicity_phrase_end": 0.4538589119911194,
+   "student_periodicity_elsewhere": 0.5805709958076477,
+   "teacher_periodicity_elsewhere": 0.5763691663742065,
+   "between_takes_phrase_end": 0.13387472927570343,
+   "between_takes_elsewhere": 0.1370692253112793,
+   "periodicity_phrase_end_by_take": [
+    0.454,
+    0.457
+   ],
+   "periodicity_elsewhere": 0.5752357244491577
+  },
+  {
+   "voice": "af_heart",
+   "phrase_end_frames": 21,
+   "student_periodicity_phrase_end": 0.1483098268508911,
+   "teacher_periodicity_phrase_end": 0.11509642004966736,
+   "student_periodicity_elsewhere": 0.5982017517089844,
+   "teacher_periodicity_elsewhere": 0.5752414464950562,
+   "between_takes_phrase_end": 0.1498786360025406,
+   "between_takes_elsewhere": 0.1332128494977951,
+   "periodicity_phrase_end_by_take": [
+    0.115,
+    0.139
+   ],
+   "periodicity_elsewhere": 0.5754316449165344
+  },
+  {
+   "voice": "am_santa",
+   "phrase_end_frames": 27,
+   "student_periodicity_phrase_end": 0.04656302556395531,
+   "teacher_periodicity_phrase_end": 0.07747707515954971,
+   "student_periodicity_elsewhere": 0.3808668255805969,
+   "teacher_periodicity_elsewhere": 0.35368743538856506,
+   "between_takes_phrase_end": 0.17085254192352295,
+   "between_takes_elsewhere": 0.1444578319787979,
+   "periodicity_phrase_end_by_take": [
+    0.077,
+    0.071
+   ],
+   "periodicity_elsewhere": 0.352578729391098
+  },
+  {
+   "voice": "af_river",
+   "phrase_end_frames": 17,
+   "student_periodicity_phrase_end": 0.667582094669342,
+   "teacher_periodicity_phrase_end": 0.6807867884635925,
+   "student_periodicity_elsewhere": 0.6456496119499207,
+   "teacher_periodicity_elsewhere": 0.6394942402839661,
+   "between_takes_phrase_end": 0.20478270947933197,
+   "between_takes_elsewhere": 0.18025639653205872,
+   "periodicity_phrase_end_by_take": [
+    0.681,
+    0.675
+   ],
+   "periodicity_elsewhere": 0.6379323601722717
+  },
+  {
+   "voice": "am_onyx",
+   "phrase_end_frames": 34,
+   "student_periodicity_phrase_end": 0.4410787522792816,
+   "teacher_periodicity_phrase_end": 0.37161126732826233,
+   "student_periodicity_elsewhere": 0.5665077567100525,
+   "teacher_periodicity_elsewhere": 0.5488635897636414,
+   "between_takes_phrase_end": 0.18595370650291443,
+   "between_takes_elsewhere": 0.18373335897922516,
+   "periodicity_phrase_end_by_take": [
+    0.372,
+    0.351
+   ],
+   "periodicity_elsewhere": 0.5498395562171936
+  },
+  {
+   "voice": "am_santa",
+   "phrase_end_frames": 64,
+   "student_periodicity_phrase_end": 0.1811075657606125,
+   "teacher_periodicity_phrase_end": 0.11219522356987,
+   "student_periodicity_elsewhere": 0.3969123661518097,
+   "teacher_periodicity_elsewhere": 0.39751505851745605,
+   "between_takes_phrase_end": 0.187835693359375,
+   "between_takes_elsewhere": 0.140592560172081,
+   "periodicity_phrase_end_by_take": [
+    0.112,
+    0.114
+   ],
+   "periodicity_elsewhere": 0.3982198238372803
+  },
+  {
+   "voice": "af_sarah",
+   "phrase_end_frames": 11,
+   "student_periodicity_phrase_end": 0.18730776011943817,
+   "teacher_periodicity_phrase_end": 0.09083380550146103,
+   "student_periodicity_elsewhere": 0.5484820604324341,
+   "teacher_periodicity_elsewhere": 0.5490238666534424,
+   "between_takes_phrase_end": 0.10717835277318954,
+   "between_takes_elsewhere": 0.13378380239009857,
+   "periodicity_phrase_end_by_take": [
+    0.091,
+    0.104
+   ],
+   "periodicity_elsewhere": 0.5495796799659729
+  },
+  {
+   "voice": "af_heart",
+   "phrase_end_frames": 18,
+   "student_periodicity_phrase_end": 0.33138900995254517,
+   "teacher_periodicity_phrase_end": 0.17607375979423523,
+   "student_periodicity_elsewhere": 0.5767419338226318,
+   "teacher_periodicity_elsewhere": 0.5567323565483093,
+   "between_takes_phrase_end": 0.11125241219997406,
+   "between_takes_elsewhere": 0.13326525688171387,
+   "periodicity_phrase_end_by_take": [
+    0.176,
+    0.17
+   ],
+   "periodicity_elsewhere": 0.5553572177886963
+  },
+  {
+   "voice": "af_bella",
+   "phrase_end_frames": 30,
+   "student_periodicity_phrase_end": 0.3062959611415863,
+   "teacher_periodicity_phrase_end": 0.055123619735240936,
+   "student_periodicity_elsewhere": 0.5905007123947144,
+   "teacher_periodicity_elsewhere": 0.5525723099708557,
+   "between_takes_phrase_end": 0.12269356846809387,
+   "between_takes_elsewhere": 0.12596315145492554,
+   "periodicity_phrase_end_by_take": [
+    0.055,
+    0.054
+   ],
+   "periodicity_elsewhere": 0.553615927696228
+  },
+  {
+   "voice": "af_sky",
+   "phrase_end_frames": 33,
+   "student_periodicity_phrase_end": 0.3169744610786438,
+   "teacher_periodicity_phrase_end": 0.34703177213668823,
+   "student_periodicity_elsewhere": 0.4831560552120209,
+   "teacher_periodicity_elsewhere": 0.48458775877952576,
+   "between_takes_phrase_end": 0.13502831757068634,
+   "between_takes_elsewhere": 0.13889604806900024,
+   "periodicity_phrase_end_by_take": [
+    0.347,
+    0.353
+   ],
+   "periodicity_elsewhere": 0.4851504862308502
+  },
+  {
+   "voice": "am_liam",
+   "phrase_end_frames": 13,
+   "student_periodicity_phrase_end": 0.4820191562175751,
+   "teacher_periodicity_phrase_end": 0.35386550426483154,
+   "student_periodicity_elsewhere": 0.5234353542327881,
+   "teacher_periodicity_elsewhere": 0.5352405905723572,
+   "between_takes_phrase_end": 0.17005831003189087,
+   "between_takes_elsewhere": 0.15724126994609833,
+   "periodicity_phrase_end_by_take": [
+    0.354,
+    0.398
+   ],
+   "periodicity_elsewhere": 0.5353624820709229
+  },
+  {
+   "voice": "am_onyx",
+   "phrase_end_frames": 16,
+   "student_periodicity_phrase_end": 0.33387860655784607,
+   "teacher_periodicity_phrase_end": 0.4799732565879822,
+   "student_periodicity_elsewhere": 0.5749260187149048,
+   "teacher_periodicity_elsewhere": 0.541230320930481,
+   "between_takes_phrase_end": 0.2302258014678955,
+   "between_takes_elsewhere": 0.17265638709068298,
+   "periodicity_phrase_end_by_take": [
+    0.48,
+    0.496
+   ],
+   "periodicity_elsewhere": 0.5390203595161438
+  },
+  {
+   "voice": "af_heart",
+   "phrase_end_frames": 11,
+   "student_periodicity_phrase_end": 0.36178693175315857,
+   "teacher_periodicity_phrase_end": 0.2998504340648651,
+   "student_periodicity_elsewhere": 0.5515983700752258,
+   "teacher_periodicity_elsewhere": 0.5305773019790649,
+   "between_takes_phrase_end": 0.10761610418558121,
+   "between_takes_elsewhere": 0.1343107670545578,
+   "periodicity_phrase_end_by_take": [
+    0.3,
+    0.333
+   ],
+   "periodicity_elsewhere": 0.5264889597892761
+  },
+  {
+   "voice": "bm_george",
+   "phrase_end_frames": 12,
+   "student_periodicity_phrase_end": 0.3280310034751892,
+   "teacher_periodicity_phrase_end": 0.0016030685510486364,
+   "student_periodicity_elsewhere": 0.5510308146476746,
+   "teacher_periodicity_elsewhere": 0.5570511221885681,
+   "between_takes_phrase_end": 0.1705779731273651,
+   "between_takes_elsewhere": 0.17649948596954346,
+   "periodicity_phrase_end_by_take": [
+    0.002,
+    0.262
+   ],
+   "periodicity_elsewhere": 0.562196671962738
+  },
+  {
+   "voice": "bm_fable",
+   "phrase_end_frames": 37,
+   "student_periodicity_phrase_end": 0.2951382100582123,
+   "teacher_periodicity_phrase_end": 0.23448152840137482,
+   "student_periodicity_elsewhere": 0.5142245888710022,
+   "teacher_periodicity_elsewhere": 0.4908214509487152,
+   "between_takes_phrase_end": 0.1819199025630951,
+   "between_takes_elsewhere": 0.17500373721122742,
+   "periodicity_phrase_end_by_take": [
+    0.234,
+    0.225
+   ],
+   "periodicity_elsewhere": 0.4899339973926544
+  },
+  {
+   "voice": "bm_lewis",
+   "phrase_end_frames": 36,
+   "student_periodicity_phrase_end": 0.2595718801021576,
+   "teacher_periodicity_phrase_end": 0.22971613705158234,
+   "student_periodicity_elsewhere": 0.3432520031929016,
+   "teacher_periodicity_elsewhere": 0.4645928740501404,
+   "between_takes_phrase_end": 0.16692620515823364,
+   "between_takes_elsewhere": 0.1510363072156906,
+   "periodicity_phrase_end_by_take": [
+    0.23,
+    0.239
+   ],
+   "periodicity_elsewhere": 0.46485790610313416
+  },
+  {
+   "voice": "bm_lewis",
+   "phrase_end_frames": 10,
+   "student_periodicity_phrase_end": 0.00684710219502449,
+   "teacher_periodicity_phrase_end": 0.00352315790951252,
+   "student_periodicity_elsewhere": 0.4119804799556732,
+   "teacher_periodicity_elsewhere": 0.4409661889076233,
+   "between_takes_phrase_end": 0.161697655916214,
+   "between_takes_elsewhere": 0.17228765785694122,
+   "periodicity_phrase_end_by_take": [
+    0.004,
+    0.003
+   ],
+   "periodicity_elsewhere": 0.4383847117424011
+  },
+  {
+   "voice": "bm_daniel",
+   "phrase_end_frames": 9,
+   "student_periodicity_phrase_end": 0.31757596135139465,
+   "teacher_periodicity_phrase_end": 0.32263749837875366,
+   "student_periodicity_elsewhere": 0.5040632486343384,
+   "teacher_periodicity_elsewhere": 0.4891290068626404,
+   "between_takes_phrase_end": 0.13428480923175812,
+   "between_takes_elsewhere": 0.16750560700893402,
+   "periodicity_phrase_end_by_take": [
+    0.323,
+    0.317
+   ],
+   "periodicity_elsewhere": 0.48866382241249084
+  },
+  {
+   "voice": "bf_alice",
+   "phrase_end_frames": 43,
+   "student_periodicity_phrase_end": 0.5969025492668152,
+   "teacher_periodicity_phrase_end": 0.6022509336471558,
+   "student_periodicity_elsewhere": 0.6459696888923645,
+   "teacher_periodicity_elsewhere": 0.6373964548110962,
+   "between_takes_phrase_end": 0.16549436748027802,
+   "between_takes_elsewhere": 0.16944937407970428,
+   "periodicity_phrase_end_by_take": [
+    0.602,
+    0.598
+   ],
+   "periodicity_elsewhere": 0.6372601389884949
+  },
+  {
+   "voice": "bf_alice",
+   "phrase_end_frames": 38,
+   "student_periodicity_phrase_end": 0.634094774723053,
+   "teacher_periodicity_phrase_end": 0.6451999545097351,
+   "student_periodicity_elsewhere": 0.6207849979400635,
+   "teacher_periodicity_elsewhere": 0.6104246377944946,
+   "between_takes_phrase_end": 0.16218867897987366,
+   "between_takes_elsewhere": 0.1600153148174286,
+   "periodicity_phrase_end_by_take": [
+    0.645,
+    0.642
+   ],
+   "periodicity_elsewhere": 0.6099595427513123
+  },
+  {
+   "voice": "bf_emma",
+   "phrase_end_frames": 16,
+   "student_periodicity_phrase_end": 0.5237200260162354,
+   "teacher_periodicity_phrase_end": 0.48800331354141235,
+   "student_periodicity_elsewhere": 0.6416918635368347,
+   "teacher_periodicity_elsewhere": 0.61449134349823,
+   "between_takes_phrase_end": 0.12127642333507538,
+   "between_takes_elsewhere": 0.1310846507549286,
+   "periodicity_phrase_end_by_take": [
+    0.488,
+    0.487
+   ],
+   "periodicity_elsewhere": 0.6144739389419556
+  },
+  {
+   "voice": "bm_george",
+   "phrase_end_frames": 53,
+   "student_periodicity_phrase_end": 0.5305096507072449,
+   "teacher_periodicity_phrase_end": 0.5213099718093872,
+   "student_periodicity_elsewhere": 0.5906075835227966,
+   "teacher_periodicity_elsewhere": 0.5885034203529358,
+   "between_takes_phrase_end": 0.1721726804971695,
+   "between_takes_elsewhere": 0.17436932027339935,
+   "periodicity_phrase_end_by_take": [
+    0.521,
+    0.522
+   ],
+   "periodicity_elsewhere": 0.5882407426834106
+  },
+  {
+   "voice": "bm_lewis",
+   "phrase_end_frames": 59,
+   "student_periodicity_phrase_end": 0.24595613777637482,
+   "teacher_periodicity_phrase_end": 0.383308470249176,
+   "student_periodicity_elsewhere": 0.3996657431125641,
+   "teacher_periodicity_elsewhere": 0.4067710340023041,
+   "between_takes_phrase_end": 0.15087956190109253,
+   "between_takes_elsewhere": 0.17757552862167358,
+   "periodicity_phrase_end_by_take": [
+    0.383,
+    0.389
+   ],
+   "periodicity_elsewhere": 0.39762359857559204
+  },
+  {
+   "voice": "bm_fable",
+   "phrase_end_frames": 32,
+   "student_periodicity_phrase_end": 0.5399012565612793,
+   "teacher_periodicity_phrase_end": 0.5351471900939941,
+   "student_periodicity_elsewhere": 0.5517209768295288,
+   "teacher_periodicity_elsewhere": 0.547395646572113,
+   "between_takes_phrase_end": 0.17527329921722412,
+   "between_takes_elsewhere": 0.1863117516040802,
+   "periodicity_phrase_end_by_take": [
+    0.535,
+    0.541
+   ],
+   "periodicity_elsewhere": 0.5487579107284546
+  },
+  {
+   "voice": "bf_emma",
+   "phrase_end_frames": 11,
+   "student_periodicity_phrase_end": 0.5456008315086365,
+   "teacher_periodicity_phrase_end": 0.6066868901252747,
+   "student_periodicity_elsewhere": 0.5783774852752686,
+   "teacher_periodicity_elsewhere": 0.5731791853904724,
+   "between_takes_phrase_end": 0.19391173124313354,
+   "between_takes_elsewhere": 0.1293078064918518,
+   "periodicity_phrase_end_by_take": [
+    0.607,
+    0.605
+   ],
+   "periodicity_elsewhere": 0.574241578578949
+  },
+  {
+   "voice": "bf_lily",
+   "phrase_end_frames": 17,
+   "student_periodicity_phrase_end": 0.35008302330970764,
+   "teacher_periodicity_phrase_end": 0.34777525067329407,
+   "student_periodicity_elsewhere": 0.5331014394760132,
+   "teacher_periodicity_elsewhere": 0.5232289433479309,
+   "between_takes_phrase_end": 0.14600403606891632,
+   "between_takes_elsewhere": 0.15385380387306213,
+   "periodicity_phrase_end_by_take": [
+    0.348,
+    0.342
+   ],
+   "periodicity_elsewhere": 0.521346926689148
+  },
+  {
+   "voice": "bf_lily",
+   "phrase_end_frames": 12,
+   "student_periodicity_phrase_end": 0.0013543954119086266,
+   "teacher_periodicity_phrase_end": 0.0035279877483844757,
+   "student_periodicity_elsewhere": 0.5052405595779419,
+   "teacher_periodicity_elsewhere": 0.48840782046318054,
+   "between_takes_phrase_end": 0.19108204543590546,
+   "between_takes_elsewhere": 0.15528438985347748,
+   "periodicity_phrase_end_by_take": [
+    0.004,
+    0.004
+   ],
+   "periodicity_elsewhere": 0.4876388907432556
+  },
+  {
+   "voice": "bm_lewis",
+   "phrase_end_frames": 46,
+   "student_periodicity_phrase_end": 0.15472091734409332,
+   "teacher_periodicity_phrase_end": 0.20713254809379578,
+   "student_periodicity_elsewhere": 0.4551953673362732,
+   "teacher_periodicity_elsewhere": 0.4877794086933136,
+   "between_takes_phrase_end": 0.14584796130657196,
+   "between_takes_elsewhere": 0.1689356118440628,
+   "periodicity_phrase_end_by_take": [
+    0.207,
+    0.203
+   ],
+   "periodicity_elsewhere": 0.4866056442260742
+  },
+  {
+   "voice": "bf_emma",
+   "phrase_end_frames": 25,
+   "student_periodicity_phrase_end": 0.5401390790939331,
+   "teacher_periodicity_phrase_end": 0.5238152742385864,
+   "student_periodicity_elsewhere": 0.6069211959838867,
+   "teacher_periodicity_elsewhere": 0.5877882242202759,
+   "between_takes_phrase_end": 0.13800616562366486,
+   "between_takes_elsewhere": 0.12569504976272583,
+   "periodicity_phrase_end_by_take": [
+    0.524,
+    0.526
+   ],
+   "periodicity_elsewhere": 0.5870938897132874
+  },
+  {
+   "voice": "bf_emma",
+   "phrase_end_frames": 25,
+   "student_periodicity_phrase_end": 0.5414409041404724,
+   "teacher_periodicity_phrase_end": 0.5145299434661865,
+   "student_periodicity_elsewhere": 0.6284819841384888,
+   "teacher_periodicity_elsewhere": 0.6005263924598694,
+   "between_takes_phrase_end": 0.11660028249025345,
+   "between_takes_elsewhere": 0.13413821160793304,
+   "periodicity_phrase_end_by_take": [
+    0.515,
+    0.513
+   ],
+   "periodicity_elsewhere": 0.6025156378746033
+  },
+  {
+   "voice": "bm_fable",
+   "phrase_end_frames": 17,
+   "student_periodicity_phrase_end": 0.5464589595794678,
+   "teacher_periodicity_phrase_end": 0.483606219291687,
+   "student_periodicity_elsewhere": 0.4631511867046356,
+   "teacher_periodicity_elsewhere": 0.4571192264556885,
+   "between_takes_phrase_end": 0.19302858412265778,
+   "between_takes_elsewhere": 0.16956952214241028,
+   "periodicity_phrase_end_by_take": [
+    0.484,
+    0.491
+   ],
+   "periodicity_elsewhere": 0.45858824253082275
+  },
+  {
+   "voice": "bm_lewis",
+   "phrase_end_frames": 45,
+   "student_periodicity_phrase_end": 0.2565878927707672,
+   "teacher_periodicity_phrase_end": 0.35331669449806213,
+   "student_periodicity_elsewhere": 0.37171751260757446,
+   "teacher_periodicity_elsewhere": 0.4122093915939331,
+   "between_takes_phrase_end": 0.15524360537528992,
+   "between_takes_elsewhere": 0.16364547610282898,
+   "periodicity_phrase_end_by_take": [
+    0.353,
+    0.351
+   ],
+   "periodicity_elsewhere": 0.4150594472885132
+  },
+  {
+   "voice": "bf_emma",
+   "phrase_end_frames": 20,
+   "student_periodicity_phrase_end": 0.6390053629875183,
+   "teacher_periodicity_phrase_end": 0.6422065496444702,
+   "student_periodicity_elsewhere": 0.6635010242462158,
+   "teacher_periodicity_elsewhere": 0.6495336890220642,
+   "between_takes_phrase_end": 0.11174352467060089,
+   "between_takes_elsewhere": 0.12489112466573715,
+   "periodicity_phrase_end_by_take": [
+    0.642,
+    0.646
+   ],
+   "periodicity_elsewhere": 0.64928138256073
+  },
+  {
+   "voice": "bm_daniel",
+   "phrase_end_frames": 23,
+   "student_periodicity_phrase_end": 0.35668113827705383,
+   "teacher_periodicity_phrase_end": 0.3574150800704956,
+   "student_periodicity_elsewhere": 0.48665884137153625,
+   "teacher_periodicity_elsewhere": 0.4762025773525238,
+   "between_takes_phrase_end": 0.16292259097099304,
+   "between_takes_elsewhere": 0.16169708967208862,
+   "periodicity_phrase_end_by_take": [
+    0.357,
+    0.351
+   ],
+   "periodicity_elsewhere": 0.4739150404930115
+  },
+  {
+   "voice": "bf_emma",
+   "phrase_end_frames": 31,
+   "student_periodicity_phrase_end": 0.3123314380645752,
+   "teacher_periodicity_phrase_end": 0.3134158253669739,
+   "student_periodicity_elsewhere": 0.6063051223754883,
+   "teacher_periodicity_elsewhere": 0.6037209630012512,
+   "between_takes_phrase_end": 0.08346608281135559,
+   "between_takes_elsewhere": 0.12891514599323273,
+   "periodicity_phrase_end_by_take": [
+    0.313,
+    0.317
+   ],
+   "periodicity_elsewhere": 0.6027038097381592
+  },
+  {
+   "voice": "bm_fable",
+   "phrase_end_frames": 45,
+   "student_periodicity_phrase_end": 0.34274768829345703,
+   "teacher_periodicity_phrase_end": 0.29986894130706787,
+   "student_periodicity_elsewhere": 0.48829612135887146,
+   "teacher_periodicity_elsewhere": 0.4762677252292633,
+   "between_takes_phrase_end": 0.16603954136371613,
+   "between_takes_elsewhere": 0.18646417558193207,
+   "periodicity_phrase_end_by_take": [
+    0.3,
+    0.303
+   ],
+   "periodicity_elsewhere": 0.4759864807128906
+  }
+ ]
+}

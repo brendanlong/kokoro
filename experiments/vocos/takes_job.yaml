@@ -1,0 +1,13 @@
+# takes.py (periodicity at phrase ends against Kokoro's decoder) for ckpt/vctk-{0.5,1.0}.pt, untracked.
+name: vocos-takes-vctk
+setup: bash experiments/vocos/setup.sh
+command: bash -c 'mkdir -p experiments/vocos/out/takes && cd experiments/vocos && for n in vctk-0.5 vctk-1.0; do ../../.venv/bin/python takes.py ../../ckpt/data/english-val.jsonl ../../ckpt/front-ml-te-audio.pt ../../ckpt/front-ml-frame_side.pt out/takes/$n.takes.json 60 2 ../../ckpt/$n.pt | grep SUMMARY; done'
+gpus: 1
+priority: 10
+env:
+  REQUIRE_CUDA: "1"
+  PYTHONUNBUFFERED: "1"
+outputs:
+  - path: experiments/vocos/out/takes
+estimated_runtime_min: 15
+max_runtime_min: 60

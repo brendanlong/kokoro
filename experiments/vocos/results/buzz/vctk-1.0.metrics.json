@@ -1,0 +1,105 @@
+{
+ "config": {
+  "loss": {
+   "msmel": 1,
+   "stft": 1,
+   "phase": 1,
+   "cplx": 1
+  },
+  "real": "/home/gpuc/.gpuc/data/vctk-24k",
+  "real_share": 1.0,
+  "init": "/home/gpuc/.gpuc/jobs/20261129-104042-fb35c4/workdir/ckpt/distilled-front-512.pt",
+  "model": {
+   "dim": 512,
+   "layers": 8,
+   "mult": 3,
+   "head": "both",
+   "full_band": true,
+   "sub": 3,
+   "noise": false
+  }
+ },
+ "steps": 8000,
+ "metrics": {
+  "mel": 0.52883,
+  "stft": 0.86488,
+  "msmel": 0.2311,
+  "phase": 0.55881,
+  "cplx": 0.23288,
+  "voiced_2_8k_phase": 0.72955,
+  "voiced_2_8k_bin_step": 0.58776,
+  "voiced_2_8k_frame_step": 0.63706,
+  "level_abs_db": 1.14358,
+  "level_bias_voiced_db": 0.02492,
+  "level_bias_unvoiced_db": 0.18719,
+  "unvoiced_logmag_bias": -0.0025,
+  "periodicity_rmse": 0.12929,
+  "vuv_f1": 0.93407,
+  "pitch_rmse_cents": 23.677,
+  "by_lang": {
+   "a": {
+    "msmel": 0.24,
+    "stft": 0.8928,
+    "phase": 0.5685,
+    "level_abs_db": 1.2502,
+    "periodicity_rmse": 0.1285
+   },
+   "b": {
+    "msmel": 0.2414,
+    "stft": 0.9423,
+    "phase": 0.5759,
+    "level_abs_db": 1.2492,
+    "periodicity_rmse": 0.1049
+   },
+   "e": {
+    "msmel": 0.249,
+    "stft": 0.9486,
+    "phase": 0.495,
+    "level_abs_db": 1.2176,
+    "periodicity_rmse": 0.112
+   },
+   "f": {
+    "msmel": 0.2171,
+    "stft": 0.9079,
+    "phase": 0.5646,
+    "level_abs_db": 0.9838,
+    "periodicity_rmse": 0.1043
+   },
+   "h": {
+    "msmel": 0.2265,
+    "stft": 0.7025,
+    "phase": 0.6144,
+    "level_abs_db": 1.0855,
+    "periodicity_rmse": 0.1761
+   },
+   "i": {
+    "msmel": 0.2478,
+    "stft": 0.918,
+    "phase": 0.5877,
+    "level_abs_db": 1.1441,
+    "periodicity_rmse": 0.1055
+   },
+   "j": {
+    "msmel": 0.1996,
+    "stft": 0.7708,
+    "phase": 0.5793,
+    "level_abs_db": 1.1777,
+    "periodicity_rmse": 0.0857
+   },
+   "p": {
+    "msmel": 0.2513,
+    "stft": 0.918,
+    "phase": 0.4842,
+    "level_abs_db": 1.1702,
+    "periodicity_rmse": 0.1085
+   },
+   "z": {
+    "msmel": 0.2073,
+    "stft": 0.783,
+    "phase": 0.5598,
+    "level_abs_db": 1.0139,
+    "periodicity_rmse": 0.2381
+   }
+  }
+ }
+}
