@@ -1,0 +1,17 @@
+# Needs ckpt/distilled-front-512.pt, ckpt/front-ml-{te-audio,frame_side}.pt and
+# ckpt/data/english-val.jsonl (60 held-out English Wikipedia chunks), untracked.
+name: vocos-why-regular
+setup: bash experiments/vocos/setup.sh
+command: bash experiments/vocos/run_regular.sh experiments/vocos/out/regular
+gpus: 1
+priority: 20
+env:
+  REQUIRE_CUDA: "1"
+  PYTHONUNBUFFERED: "1"
+  PYTORCH_CUDA_ALLOC_CONF: expandable_segments:True
+secrets: [AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY]
+outputs:
+  - path: experiments/vocos/out/regular
+    s3: s3://brendanlong-experiments/kokoro-vocos/{job_id}/regular
+estimated_runtime_min: 100
+max_runtime_min: 240

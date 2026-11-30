@@ -37,9 +37,12 @@ dev = "cuda" if torch.cuda.is_available() else "cpu"
 torch.set_num_threads(4)
 rng = random.Random(0)
 kokoro = KModel(repo_id="hexgrad/Kokoro-82M").eval()
-st.install(kokoro, st.load_students(kokoro, STUDENTS))
-front = adaln.make_student(kokoro)
-adaln.load_frame_side(front, torch.load(FRAME_SIDE, weights_only=True)["state"])
+front = kokoro  # "-" for STUDENTS_PT or FRAME_SIDE_PT keeps the original Kokoro's, as in make_corpus.py
+if STUDENTS != "-":
+    st.install(kokoro, st.load_students(kokoro, STUDENTS))
+if FRAME_SIDE != "-":
+    front = adaln.make_student(kokoro)
+    adaln.load_frame_side(front, torch.load(FRAME_SIDE, weights_only=True)["state"])
 kokoro, front = kokoro.to(dev).eval(), front.to(dev).eval()
 student = None
 if DECODER:
