@@ -1,0 +1,38 @@
+{
+ "full front | elsewhere": {
+  "f0_hz_voiced": 145.123,
+  "voiced_share": 0.788,
+  "below_80hz_share": 0.28,
+  "energy": 3.732
+ },
+ "full front | phrase end": {
+  "f0_hz_voiced": 141.459,
+  "voiced_share": 0.252,
+  "below_80hz_share": 0.777,
+  "energy": -3.607
+ },
+ "lstm-free | elsewhere": {
+  "f0_hz_voiced": 148.627,
+  "voiced_share": 0.769,
+  "below_80hz_share": 0.274,
+  "energy": 3.682
+ },
+ "lstm-free | phrase end": {
+  "f0_hz_voiced": 150.887,
+  "voiced_share": 0.239,
+  "below_80hz_share": 0.777,
+  "energy": -3.596
+ },
+ "original | elsewhere": {
+  "f0_hz_voiced": 150.162,
+  "voiced_share": 0.761,
+  "below_80hz_share": 0.274,
+  "energy": 3.679
+ },
+ "original | phrase end": {
+  "f0_hz_voiced": 152.486,
+  "voiced_share": 0.225,
+  "below_80hz_share": 0.791,
+  "energy": -3.683
+ }
+}
